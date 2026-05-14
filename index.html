@@ -1,29 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>loguin</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-            background-color: rgb(202, 8, 8);
-            color: rgb(255, 240, 240);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
 
-        input {
-            display: block;
-            margin: 10px auto;
-            padding: 8px 16px;
-        }
-    </style>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #b30000, #ff4d4d);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #b30000;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #b30000;
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background-color: #b30000;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #800000;
+    }
+  </style>
 </head>
 <body>
-     <h2>login</h2>
-     <input type="text" placeholder="Usuário">
-     <input type="password" placeholder="senha">
-     <button type="submit">entrar</button>
+
+  <div class="container">
+    <h2>Cadastro</h2>
+
+    <form>
+      <input type="text" placeholder="Nome completo" required>
+
+      <input type="text" placeholder="CPF" maxlength="14" required>
+
+      <input type="date" required>
+
+      <input type="tel" placeholder="Telefone" required>
+
+      <input type="email" placeholder="Email" required>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+
 </body>
 </html>
